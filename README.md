@@ -166,13 +166,3 @@ Demo login:
 cd backend
 mvn test
 ```
-
----
-
-## Future Improvements
-
-- Flyway database migrations
-- Recurring transactions scheduler
-- CSV / PDF export
-- Multi-currency support
-- Mobile app (React Native)
